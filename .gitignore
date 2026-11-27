@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.local
+# environments / build output
+backend/.venv/
+frontend/node_modules/
+frontend/.next/
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+.DS_Store
+# local data, caches and logs (large; rebuilt by the ingester)
+backend/data/valueline.db*
+backend/data/cache/
+backend/data/*.lock
+backend/logs/
+data/
+# static demo build (NEXT_DEMO=1) and its recorded snapshot
+frontend/out/
+frontend/demo-data/
